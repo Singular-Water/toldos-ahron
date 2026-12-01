@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cong. Toldos Ahron Monsey | ביה"ד תולדות אהרן מאנסי</title>
+<style>
+  :root {
+    --bg: #f3f6f4;
+    --ink: #1d2b26;
+    --muted: #55655e;
+    --accent: #1f5e4b;
+    --accent-ink: #ffffff;
+    --card: #ffffff;
+    --line: #d5dfda;
+    --bg2: #dbe8e1;
+    --overlay: rgba(243, 246, 244, 0.80);
+    --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 4 68 36 36 68 4 36Z' fill='none' stroke='%231f5e4b' stroke-opacity='.10' stroke-width='1.2'/%3E%3Cpath d='M36 20 52 36 36 52 20 36Z' fill='none' stroke='%231f5e4b' stroke-opacity='.07' stroke-width='1'/%3E%3Ccircle cx='36' cy='36' r='2' fill='%231f5e4b' fill-opacity='.10'/%3E%3C/svg%3E");
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121a17;
+      --ink: #e8f0ec;
+      --muted: #9db0a7;
+      --accent: #5fbf9f;
+      --accent-ink: #0c1512;
+      --card: #1a2420;
+      --line: #2b3a34;
+      --bg2: #0b100e;
+      --overlay: rgba(18, 26, 23, 0.78);
+      --pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 4 68 36 36 68 4 36Z' fill='none' stroke='%235fbf9f' stroke-opacity='.12' stroke-width='1.2'/%3E%3Cpath d='M36 20 52 36 36 52 20 36Z' fill='none' stroke='%235fbf9f' stroke-opacity='.08' stroke-width='1'/%3E%3Ccircle cx='36' cy='36' r='2' fill='%235fbf9f' fill-opacity='.12'/%3E%3C/svg%3E");
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--bg);
+    /* Layers, top to bottom: pattern, readability overlay, shul photo (background.jpg), gradient fallback */
+    background-image:
+      var(--pattern),
+      linear-gradient(var(--overlay), var(--overlay)),
+      url("background.jpg"),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+    background-size: auto, 100% 100%, 100% auto, cover;
+    background-position: 0 0, center, center top, center;
+    background-repeat: repeat, no-repeat, no-repeat, no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    line-height: 1.15;
+    margin: 0 0 8px;
+  }
+  .he {
+    font-family: "Times New Roman", "David", serif;
+    font-size: clamp(1.4rem, 4.5vw, 2rem);
+    margin: 0 0 14px;
+    color: var(--accent);
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin: 0 0 28px;
+    max-width: 60ch;
+  }
+  .photo {
+    margin: 0 0 32px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--card);
+  }
+  .photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .pay {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 24px;
+  }
+  .pay h2 { margin: 0 0 6px; font-size: 1.4rem; }
+  .pay p { margin: 0 0 18px; color: var(--muted); }
+  .contact { margin-top: 32px; }
+  .contact h2 { margin: 0 0 8px; font-size: 1.4rem; }
+  .contact address { font-style: normal; color: var(--muted); }
+  .contact a { color: var(--accent); }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-decoration: none;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 6px;
+  }
+  .button:hover { filter: brightness(1.08); }
+  .button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cong. Toldos Ahron Monsey</h1>
+  <p class="he" lang="he" dir="rtl">ביה"ד תולדות אהרן מאנסי</p>
+  <p class="lead">Welcome. Use the button below to reach our payment portal.</p>
+
+  <!-- Put your photo (with the people removed) in the same folder, named photo.jpg -->
+  <figure class="photo">
+    <img src="photo.jpg" alt="Cong. Toldos Ahron Monsey">
+  </figure>
+
+  <section class="pay">
+    <h2>Make a payment</h2>
+    <p>Payments are handled securely through our payment portal.</p>
+    <a class="button" href="https://donary.com/2358" target="_blank" rel="noopener">Go to payment portal</a>
+  </section>
+
+  <section class="contact">
+    <h2>Contact us</h2>
+    <address>
+      48 Suzanne Dr<br>
+      Spring Valley, NY 10977<br>
+      <a href="mailto:office@toldosahron.org">office@toldosahron.org</a>
+    </address>
+  </section>
+</main>
+</body>
+</html>
